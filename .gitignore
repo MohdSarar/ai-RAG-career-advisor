@@ -1,0 +1,39 @@
+# Environment
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model files
+*.pkl
+*.pt
+*.bin
+*.model
+
+# Logs
+*.log
+
+# Cache TF-IDF / nlp / embeddings
+*.cache
+cache/
+data_cache/
+
+# VSCode
+.vscode/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+
+# OneDrive temp
+~$*

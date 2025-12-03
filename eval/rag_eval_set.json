@@ -1,0 +1,123 @@
+[
+  {
+    "id": "Q1",
+    "query": "je veux me reconvertir comme data analyst avec un parcours complet",
+    "expected_ids": ["INT-8"],
+    "expected_source": "internal",
+    "expected_titles": ["Parcours Data Analyst"],
+    "notes": "Reconversion data, parcours long, interne Madel Data Expertise"
+  },
+  {
+    "id": "Q2",
+    "query": "formation pour apprendre Power BI pour faire des tableaux de bord",
+    "expected_ids": ["INT-1"],
+    "expected_source": "internal",
+    "expected_titles": ["Power BI"],
+    "notes": "Data viz business, outil Power BI"
+  },
+  {
+    "id": "Q3",
+    "query": "je cherche une formation cloud sur Azure pour administrer des ressources",
+    "expected_ids": ["INT-2"],
+    "expected_source": "internal",
+    "expected_titles": ["Cloud Azure"],
+    "notes": "Cloud / Azure / administration"
+  },
+  {
+    "id": "Q4",
+    "query": "je veux comprendre le machine learning et entraîner des modèles prédictifs",
+    "expected_ids": ["INT-6"],
+    "expected_source": "internal",
+    "expected_titles": ["Machine Learning"],
+    "notes": "ML généraliste, interne"
+  },
+  {
+    "id": "Q5",
+    "query": "formation deep learning pour faire de la vision par ordinateur et du NLP",
+    "expected_ids": ["INT-5"],
+    "expected_source": "internal",
+    "expected_titles": ["Deep Learning"],
+    "notes": "DL + vision + NLP"
+  },
+  {
+    "id": "Q6",
+    "query": "je veux apprendre SQL et NoSQL pour gérer des bases de données",
+    "expected_ids": ["INT-3"],
+    "expected_source": "internal",
+    "expected_titles": ["SQL/NoSQL"],
+    "notes": "Bases de données SQL + NoSQL"
+  },
+  {
+    "id": "Q7",
+    "query": "je dois mettre en place des flux ETL et intégrer des données de plusieurs sources",
+    "expected_ids": ["INT-4"],
+    "expected_source": "internal",
+    "expected_titles": ["Intégration des données (ETL)"],
+    "notes": "Data engineer / ETL / Talend"
+  },
+  {
+    "id": "Q8",
+    "query": "je cherche une formation Python pour faire de la data visualisation avancée",
+    "expected_ids": ["INT-9"],
+    "expected_source": "internal",
+    "expected_titles": ["Python – Data Visualisation"],
+    "notes": "Python dataviz"
+  },
+  {
+    "id": "Q9",
+    "query": "je veux une formation d'introduction à l'intelligence artificielle pour managers",
+    "expected_ids": ["INT-10"],
+    "expected_source": "internal",
+    "expected_titles": ["Intelligence Artificielle"],
+    "notes": "IA pour décideurs / overview"
+  },
+
+  {
+    "id": "Q10",
+    "query": "je voudrais travailler en crèche ou école maternelle avec un diplôme reconnu",
+    "expected_ids": ["RNCP38565"],
+    "expected_source": "rncp",
+    "expected_titles": ["Accompagnant éducatif petite enfance"],
+    "notes": "CAP petite enfance, métier assistance auprès d'enfants"
+  },
+  {
+    "id": "Q11",
+    "query": "je veux un CAP pour travailler sur des chantiers en béton armé",
+    "expected_ids": ["RNCP39510"],
+    "expected_source": "rncp",
+    "expected_titles": ["Constructeur d'ouvrages en béton armé"],
+    "notes": "Profil BTP béton armé"
+  },
+  {
+    "id": "Q12",
+    "query": "je voudrais devenir éducateur sportif avec un diplôme professionnel",
+    "expected_ids": ["RNCP28573"],
+    "expected_source": "rncp",
+    "expected_titles": ["Brevet Professionnel de la Jeunesse, de l'Éducation Populaire et du Sport"],
+    "notes": "BPJEPS éducateur sportif"
+  },
+  {
+    "id": "Q13",
+    "query": "je veux une licence professionnelle pour être projeteur en génie civil",
+    "expected_ids": ["RNCP21215"],
+    "expected_source": "rncp",
+    "expected_titles": ["Licence professionnelle Génie civil et construction spécialité Projeteur structures"],
+    "notes": "LP génie civil projeteur structures"
+  },
+  {
+    "id": "Q14",
+    "query": "je cherche un master informatique pour devenir ingénieur d'étude et développement",
+    "expected_ids": ["RNCP30596"],
+    "expected_source": "rncp",
+    "expected_titles": ["mention Informatique"],
+    "notes": "Master info niveau 7"
+  },
+  {
+    "id": "Q15",
+    "query": "je veux un titre d'ingénieur en électronique et informatique industrielle",
+    "expected_ids": ["RNCP31486"],
+    "expected_source": "rncp",
+    "expected_titles": ["Ingénieur diplômé de l'Ecole nationale supérieure de l'électronique et de ses applications (ENSEA)"],
+    "notes": "Titre ingénieur ENSEA"
+  }
+]

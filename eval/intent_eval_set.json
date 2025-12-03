@@ -1,0 +1,96 @@
+[
+  { "utterance": "salut, j'ai besoin d'aide", "expected_intent": "greeting" },
+  { "utterance": "bonjour conseiller", "expected_intent": "greeting" },
+
+  { "utterance": "je m'appelle Mohammed", "expected_intent": "profile_name" },
+  { "utterance": "moi c'est Julie", "expected_intent": "profile_name" },
+
+  { "utterance": "j'ai 30 ans", "expected_intent": "profile_age" },
+  { "utterance": "j'ai bientot 40 ans", "expected_intent": "profile_age" },
+
+  { "utterance": "je suis en reconversion professionnelle", "expected_intent": "profile_situation" },
+  { "utterance": "je suis développeur mais je veux changer", "expected_intent": "profile_situation" },
+
+  { "utterance": "je veux devenir data analyst", "expected_intent": "profile_objective" },
+  { "utterance": "mon objectif c'est de travailler dans l'IA", "expected_intent": "profile_objective" },
+
+  { "utterance": "je cherche une formation qui me correspond dans la data", "expected_intent": "search_formation" },
+  { "utterance": "est-ce que Madel Data Expertise propose des formations adaptées à mon profil ?", "expected_intent": "search_formation" },
+
+  { "utterance": "je prends la première formation", "expected_intent": "formation_select" },
+  { "utterance": "je sélectionne la 2", "expected_intent": "formation_select" },
+
+  { "utterance": "quels sont les objectifs de cette formation ?", "expected_intent": "formation_details_objectives" },
+  { "utterance": "je vais apprendre quoi exactement dans cette formation ?", "expected_intent": "formation_details_objectives" },
+
+  { "utterance": "c'est pour qui cette formation ?", "expected_intent": "formation_details_public" },
+  { "utterance": "est-ce que c'est accessible aux débutants ?", "expected_intent": "formation_details_public" },
+
+  { "utterance": "ça dure combien de temps cette formation ?", "expected_intent": "formation_details_duration" },
+  { "utterance": "combien d'heures par semaine ?", "expected_intent": "formation_details_duration" },
+
+  { "utterance": "combien ça coûte cette formation ?", "expected_intent": "formation_details_price" },
+  { "utterance": "est-ce finançable par le CPF ?", "expected_intent": "formation_details_price" },
+
+  { "utterance": "c'est où la formation, en ligne ou en présentiel ?", "expected_intent": "formation_details_location" },
+  { "utterance": "est-ce que c'est à distance ?", "expected_intent": "formation_details_location" },
+
+  { "utterance": "comment je fais pour m'inscrire ?", "expected_intent": "formation_details_inscription" },
+  { "utterance": "la procédure d'inscription c'est quoi ?", "expected_intent": "formation_details_inscription" },
+
+  { "utterance": "est-ce que cette formation est certifiante ?", "expected_intent": "info_certif" },
+  { "utterance": "est-ce que c'est diplômant ou juste une attestation ?", "expected_intent": "info_certif" },
+
+  { "utterance": "quels sont les prérequis de cette formation ?", "expected_intent": "info_prerequests" },
+  { "utterance": "est-ce que c'est accessible sans diplôme ?", "expected_intent": "info_prerequests" },
+
+  { "utterance": "je veux me reconvertir à 40 ans, c'est trop tard ?", "expected_intent": "advice_reconversion" },
+  { "utterance": "comment me reconvertir vers la data science ?", "expected_intent": "advice_reconversion" },
+
+  { "utterance": "peux-tu m'aider à faire un cv data analyst ?", "expected_intent": "advice_cv" },
+  { "utterance": "mon cv est nul, je dois l'améliorer", "expected_intent": "advice_cv" },
+
+  { "utterance": "j'ai un entretien demain, tu peux m'aider ?", "expected_intent": "advice_interview" },
+  { "utterance": "questions fréquentes en entretien data analyst ?", "expected_intent": "advice_interview" },
+
+  { "utterance": "je dois faire une lettre de motivation pour une formation", "expected_intent": "advice_motivation_letter" },
+  { "utterance": "aide moi à rédiger une lettre de motivation", "expected_intent": "advice_motivation_letter" },
+
+  { "utterance": "où chercher un emploi de data analyst ?", "expected_intent": "advice_job_search" },
+  { "utterance": "meilleurs sites pour trouver un job dans la data ?", "expected_intent": "advice_job_search" },
+
+  { "utterance": "je veux faire un bilan de compétences", "expected_intent": "advice_skills_assessment" },
+
+  { "utterance": "comment financer ma formation, cpf ou pôle emploi ?", "expected_intent": "advice_financing" },
+
+  { "utterance": "je veux créer mon entreprise dans la data", "expected_intent": "advice_entrepreneurship" },
+
+  { "utterance": "ensuite ?", "expected_intent": "continuation" },
+  { "utterance": "ok et après ?", "expected_intent": "continuation" },
+
+  { "utterance": "oui c'est parfait", "expected_intent": "confirmation" },
+  { "utterance": "exactement c'est ça", "expected_intent": "confirmation" },
+
+  { "utterance": "non c'est pas ça, autre chose", "expected_intent": "negation" },
+  { "utterance": "aucune formation ne me convient", "expected_intent": "negation" },
+
+  { "utterance": "aide moi, je comprends pas trop", "expected_intent": "help" },
+
+  { "utterance": "merci beaucoup pour ton aide", "expected_intent": "thanks" },
+
+  { "utterance": "ok à bientôt, au revoir", "expected_intent": "goodbye" },
+
+  { "utterance": "tu peux me faire un résumé de notre conversation ?", "expected_intent": "report" },
+
+  { "utterance": "je ne sais pas quoi faire, je suis perdu", "expected_intent": "unclear" },
+
+  { "utterance": "c'est quoi le métier de data analyst exactement ?", "expected_intent": "job_info" },
+
+  { "utterance": "quels sont les secteurs qui recrutent dans la data ?", "expected_intent": "sector_info" },
+
+  { "utterance": "formations à distance uniquement", "expected_intent": "filtered_search" },
+
+  { "utterance": "peux-tu comparer la formation Power BI et la formation SQL ?", "expected_intent": "compare_formations" },
+
+  { "utterance": "qui es-tu, tu es un bot ?", "expected_intent": "other_questions" }
+]
